@@ -77,7 +77,7 @@ export default function TransactionList({ transactions, onDelete }) {
                 </span>
                 <button 
                   onClick={() => onDelete(t.id)}
-                  className="w-8 h-8 rounded-full flex items-center justify-center text-slate-600 hover:bg-rose-500/10 hover:text-rose-400 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all"
+                  className="w-8 h-8 rounded-full flex items-center justify-center text-slate-500 hover:bg-rose-500/10 hover:text-rose-400 transition-all"
                   title="ลบรายการ"
                 >
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
